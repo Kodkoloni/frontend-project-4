@@ -1,0 +1,67 @@
+body{
+    background-color: black;
+}
+
+.containers{
+    padding-inline: 15%;
+}
+
+.bg-sari{
+    background-color: #FFCB03;
+}
+
+.border-turuncu{
+    border-color: orange !important;
+}
+
+.input-group input:focus{
+    outline: 2px solid orange !important;
+}
+
+::placeholder{
+    color: black !important;
+    font-weight: bold !important;
+}
+
+.position{
+    position: absolute;
+    bottom: 3%;
+    right: 5%;
+    font-size: clamp(12px, 2vw, 24px);
+}
+
+.footer-yazi{
+    font-size: clamp(20px, 3vw, 30px);
+}
+
+@media screen and (max-width:580px){
+    .footer-img-boyut{
+        width: 250px !important;
+    }
+}
+
+@media screen and (max-width:490px){
+    .logo-boyut{
+        width: 150px;
+    }
+
+    .footer-yazi{
+        width: 100% !important;
+    }
+}
+
+@media screen and (max-width:350px){
+    .col-xs-12{
+        flex: 0 0 100% !important;
+        /* flex-grow : 0 --> ekrandaki boşluklar doldurulmayacak. 
+            flex-shrink : 0 --> ekran küçüldüğü zaman fotoğraf sıkışmayacak.
+            flex-basis : 100% --> başlangıçta fotoğrafın boyutu 100% olacak.
+        */
+        max-width: 100% !important;
+        /* Fotoğrafın kapsayıcısı olarak alanın tamamını kapla demek */
+    }
+
+    .footer-img-boyut{
+        width: 200px !important;
+    }
+}
